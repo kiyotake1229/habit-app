@@ -10,7 +10,7 @@
 | 通信 | なし（完全オフライン） |
 | データ | 端末内のみ（localStorage＋ネイティブ保存の二重化） |
 | PWA | 対応（`manifest.json` / `sw.js` / アイコン一式） |
-| iOS | **Capacitor 構築済み** → [`ios-app/`](ios-app/)。GitHub Actions（Xcode 26）でビルド確認済み。プライバシーマニフェストと暗号化の申告あり（docs #0002） |
+| iOS | **Capacitor 構築済み** → [`ios-app/`](ios-app/)。GitHub Actions（Xcode 26）でビルド確認済み。プライバシーマニフェストと暗号化の申告あり（docs #0002）。起動のときに画面が真っ黒になる不具合を直した（起動画面の画像を 2048×2048 に。docs #0004） |
 
 ---
 
