@@ -41,7 +41,7 @@ ios-app/
 ```bash
 npm install        # 依存取得（初回のみ）
 npm run sync       # ../index.html の変更をiOSプロジェクトへ反映
-npm run icons      # アイコン・スプラッシュ再生成（最後に起動画面の画像を 2048px に縮める。docs #0004）
+npm run icons      # アイコン・スプラッシュ再生成（起動画面の地の色を指定し、最後に画像を 2048px に縮める。docs #0004・#0005）
 npm run open       # Xcodeで開く（要Xcode）
 ```
 
