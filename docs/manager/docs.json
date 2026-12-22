@@ -1,8 +1,18 @@
 {
-  "next_no": 6,
-  "total": 5,
-  "generated_at": "2026-12-15T11:36:56.243670",
+  "next_no": 7,
+  "total": 6,
+  "generated_at": "2026-12-23T00:50:17.876846",
   "documents": [
+    {
+      "no": 6,
+      "date": "2026-12-23",
+      "type": "BUG",
+      "category": "PWA",
+      "title": "ほかのアプリの控えを消していた不具合",
+      "filename": "20261223_BUG_0006_PWA_ほかのアプリの控えを消していた不具合.md",
+      "extension": "md",
+      "summary": "「コツコツ」の Service Worker（`sw.js`）は、有効になる時に「今の名前以外の控え（キャッシュ）を全部消す」作りだった。ブラウザの控え（Cache Storage）は、公開先（`https://kiyotake1229.github.io`）ごとに1つで、フォルダ（`/habit-app/`）ごとには分かれない。そのため、コツコツを初めて開いた時と、コツコツの版が上がった時に、同"
+    },
     {
       "no": 5,
       "date": "2026-12-15",
